@@ -5,7 +5,7 @@
 <h1 align="center">👋 Welcome to OceanT-shirt's Repo!</h1>
 
 > [!IMPORTANT]
-> We're Hiring (URL coming soon)
+> We're Hiring ([Our Company](https://gather-inc.com/))
 
 <h3 align="center">Modern Technology Enthusiast from Japan 🇯🇵</h3>
 
